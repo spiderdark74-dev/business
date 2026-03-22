@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TrendDrop</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+<header class="header">
+    <nav class="navbar">
+        <div class="logo">TrendDrop</div>
+
+        <ul class="nav-menu">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Products</a></li>
+        </ul>
+
+        <button class="cart-btn" onclick="toggleCart()">
+            <i class="fas fa-shopping-cart"></i>
+            <span id="cartCount">0</span>
+        </button>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Trending Products</h1>
+    <p>Best dropshipping products in one place</p>
+</section>
+
+<div class="filters">
+    <button onclick="filterProducts('all')">All</button>
+    <button onclick="filterProducts('tech')">Tech</button>
+    <button onclick="filterProducts('fashion')">Fashion</button>
+    <button onclick="filterProducts('home')">Home</button>
+</div>
+
+<section class="products">
+    <div id="productsGrid"></div>
+</section>
+
+<!-- Cart -->
+<div id="cartModal" class="cart-modal">
+    <div class="cart-box">
+        <h2>Cart</h2>
+        <div id="cartItems"></div>
+        <h3>Total: $<span id="cartTotal">0</span></h3>
+        <button onclick="checkout()">Checkout</button>
+        <button onclick="toggleCart()">Close</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
